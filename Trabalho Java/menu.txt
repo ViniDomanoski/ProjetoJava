@@ -1,0 +1,13 @@
+1 - Cadastrar Pessoa
+2 - Listar Pessoas
+3 - Atualizar Pessoa
+4 - Excluir Pessoa
+5 - Cadastrar Produto
+6 - Listar Produtos
+7 - Atualizar Produto
+8 - Excluir Produto
+9 - Cadastrar Pedido de Venda
+10 - Listar Pedidos de Venda
+11 - Atualizar Pedido de Venda
+12 - Excluir Pedido de Venda
+0 - Sair

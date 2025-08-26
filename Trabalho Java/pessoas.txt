@@ -1,0 +1,3 @@
+1;Vinicius;AMBOS;80610190|Rua Paraiba|3549|Ap107|Residencial
+2;Alan;FORNECEDOR;12345678|Avenida Garibaldi|12|comercio|Comercial
+3;Eduardo;CLIENTE;09876543|Rua Auard|26|casa|Comercial

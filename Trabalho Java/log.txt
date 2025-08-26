@@ -1,0 +1,22 @@
+Cadastrada pessoa: 1;Eduardo;AMBOS
+Atualizada pessoa: 1;Eduardo Fragozo;AMBOS
+Excluída pessoa: 1;Eduardo Fragozo;AMBOS
+Cadastrada pessoa: 1;a;AMBOS
+Cadastrado produto: 1;asda;13.0;55.0;1
+Atualizado produto: 1;Arco;1.0;3.0;1
+Excluído produto: 1
+Cadastrada pessoa: 1;Eduardo Fragozo;AMBOS
+Cadastrada pessoa: 12;Alex;AMBOS
+Cadastrada pessoa: 1;Eduardo;AMBOS
+Atualizada pessoa: 12;Allan;FORNECEDOR
+Cadastrada pessoa: 3;Vinicius;CLIENTE
+Cadastrada pessoa: 1;Eduardo;AMBOS
+Cadastrada pessoa: 3;Vinicius;AMBOS
+Excluída pessoa: 3;Vinicius;AMBOS
+Cadastrada pessoa: 1;Vinicius;AMBOS;80610190|Rua Paraiba|3549|Ap107|Residencial
+Cadastrada pessoa: 2;Allan;CLIENTE;82220000|Avenida Garibaldi|24|Casa|Residencial
+Atualizada pessoa: 2;a;FORNECEDOR;
+Atualizada pessoa: 2;Allan;FORNECEDOR;12345678|Avenida Garibaldi|24|Casa|Residencial
+Cadastrada pessoa: 3;Eduardo;CLIENTE;09876543|Rua Auard|26|casa|Comercial
+Atualizada pessoa: 2;Alan;FORNECEDOR;12345678|Avenida Garibaldi|12|comercio|Comercial
+Cadastrado produto: 1;Lapis;2.0;4.0;1
